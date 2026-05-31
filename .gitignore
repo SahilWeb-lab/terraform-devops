@@ -1,0 +1,16 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# SSH Keys
+*.pem
+terra-key-ec2
+terra-key-ec2.pub
+
+# Terraform Variables
+*.tfvars
+
+# Crash Logs
+crash.log
